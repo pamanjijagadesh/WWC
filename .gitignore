@@ -1,0 +1,20 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Vector database (generated files)
+vectors/
+
+# IDE files
+.vscode/
+
+# Private chat history
+chat_history.json
